@@ -1,8 +1,8 @@
 # Burnout at $100K
 
-[![make.fun](https://make.fun/api/badge/competition/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/entries/oxrhein)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun](https://make.fun/api/badge/competition/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/rank/oxrhein)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
-[![make.fun](https://make.fun/api/badge/competition/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/prize/oxrhein)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e.svg)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![rank](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/oxrhein/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/rank.svg)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
+[![reward](https://make.fun/badge/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/oxrhein/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e/reward.svg)](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e)
 
 One Line on Next Week: Bitcoin and AI Agents — a single punchy prediction
 for [make.fun](https://make.fun/competitions/u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e).
